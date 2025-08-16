@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tribute to A.P.J Abdul Kalam</title>
+  <style>
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #b9abab;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header{
+      background-color: #b032b9;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+    }
+    h2{
+       font-size: 28px;
+       margin: 0;
+    }
+    .content{
+      padding: 20px;
+      max-width: 900px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    Tribute A.P.J Abdul Kalam
+  </header>
+  <div class="content">
+    <section class="biography">
+      <img src="./Tribute to A.P.J Abdul Kalam_files/abdul kalam.jpg" width="100">
+      <h2>
+        About A.P.J Abdul Kamal
+      </h2>
+      <p>A.P.J. Abdul Kalam, the "Missile Man of India," was born on October 15, 1931, in Rameswaram, Tamil Nadu. He served as the 11th President of India and was a renowned scientist, known for his work in India's space and missile programs.
+</p>
+
+    </section>
+    <section>
+      <h2>
+       Achievements
+      </h2>
+       <ul>
+                <li>Developed India’s first satellite launch vehicle (SLV-III)</li>
+                <li>Led India's successful nuclear tests in 1998</li>
+                <li>Wrote books like "Wings of Fire" and "India 2020"</li>
+                <li>Received the Bharat Ratna, India's highest civilian award</li>
+            </ul>
+    </section>
+
+  </div>
+  <footer>
+    <p>Created by mahima bhardwaj. All rights reseverd.</p>
+  </footer>
+
+
+  
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+</body></html>
